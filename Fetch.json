@@ -1,11 +1,9 @@
-
-
 [
   {
     "id": 1,
     "name": "Bugatti Chiron Super Sport",
     "description": "A hyper car with 1,577 hp and top speed over 300 mph.",
-    "price": "$ 3,900,000",
+    "price": 3900000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/f8/55/1e/f8551ecf4aaeb7bdd76700ca5be018ca.jpg"
@@ -14,7 +12,7 @@
     "id": 2,
     "name": "Ferrari LaFerrari",
     "description": "Hybrid V12 super car combining electric motors and 6.3 L V12 engine.",
-    "price": "$ 1,500,000",
+    "price": 1500000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/736x/00/2b/71/002b71455e842838f14da24c2e4d8437.jpg"
@@ -23,7 +21,7 @@
     "id": 3,
     "name": "McLaren P1",
     "description": "Plug-in hybrid with active aerodynamics and F1 technology.",
-    "price": "$ 1,200,000",
+    "price": 1200000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/45/81/b6/4581b6f7c85c7edf3b534c48844a71ef.jpg"
@@ -32,7 +30,7 @@
     "id": 4,
     "name": "Porsche 918 ",
     "description": "Hybrid hyper car with 887 hp and advanced electric system.",
-    "price": "$ 845,000",
+    "price": 845000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/736x/e4/37/11/e43711e4feaff2250ea337cddb3db3ad.jpg"
@@ -41,7 +39,7 @@
     "id": 5,
     "name": "Koenigsegg Jesko",
     "description": "9-speed light-speed transmission, over 1,600 hp.",
-    "price": "3,000,000",
+    "price": 3000000,
     "category": "Hyper car",
     "unit": "USD",
     "image": "https://i.pinimg.com/736x/bf/de/41/bfde419500e0e6cc570cc8f9076d2ae0.jpg"
@@ -50,7 +48,7 @@
     "id": 6,
     "name": "Aston Martin Valkyrie",
     "description": "Radical AM-RB hyper car designed with Red Bull for track and road.",
-    "price": "$ 3,500,000",
+    "price": 3500000,
     "category": "Hyper car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/e0/74/6a/e0746a0fdc73399f8acf169f2f75b531.jpg"
@@ -59,7 +57,7 @@
     "id": 7,
     "name": "Lamborghini Aventador SVJ",
     "description": "V12 monster, extreme aerodynamics, very limited edition.",
-    "price": " $ 800,000",
+    "price": 800000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/ee/68/99/ee689969bc63f913d6e3a922e25f3315.jpg"
@@ -68,7 +66,7 @@
     "id": 8,
     "name": "Rimac Nevera",
     "description": "All-electric hyper car with ~1,900 hp and 0-60 in ~1.85s.",
-    "price": " 2,200,000",
+    "price": 2200000,
     "category": "Hyper car",
     "unit": "USD",
     "image": "https://i.pinimg.com/736x/70/31/be/7031be47aed14b98306d78ff0b8a4174.jpg"
@@ -77,7 +75,7 @@
     "id": 9,
     "name": "Pagani Huayra",
     "description": "Italian-crafted V12 special with active aero elements.",
-    "price":"$ 1,400,000",
+    "price": 1400000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/736x/e0/8e/69/e08e69e9bfe43280082767d221492576.jpg"
@@ -86,7 +84,7 @@
     "id": 10,
     "name": "Pagani Utopia",
     "description": "Next-gen Pagani with 7.0 L V12 and bespoke design. :contentReference[oaicite:0]{index=0}",
-    "price": "$ 2,200,000",
+    "price": 2200000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/736x/2f/4f/44/2f4f4465a99d0ec360a4b6c2e35d101d.jpg"
@@ -95,7 +93,7 @@
     "id": 11,
     "name": "Bugatti Centodieci",
     "description": "Tribute hyper car to the EB110 with quad-turbo W16. :contentReference[oaicite:1]{index=1}",
-    "price": "$ 9,000,000",
+    "price": 9000000,
     "category": "Hyper car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/36/ee/25/36ee257cb51d3841dcc767f8970180a5.jpg"
@@ -104,7 +102,7 @@
     "id": 12,
     "name": "McLaren 720S",
     "description": "720 PS twin-turbo V8, lightweight and sharp handling. :contentReference[oaicite:2]{index=2}",
-    "price":" $ 300,000",
+    "price": 300000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/736x/63/00/fb/6300fbce7def33d5dcb7c92543a0c3e9.jpg"
@@ -113,7 +111,7 @@
     "id": 13,
     "name": "McLaren Elva",
     "description": "Open-top speedster, no windshield, pure driving experience. :contentReference[oaicite:3]{index=3}",
-    "price": "$ 1,800,000",
+    "price": 1800000,
     "category": "Hyper car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/2b/4a/22/2b4a22aa410ed74474a6ae561ef024e8.jpg"
@@ -122,7 +120,7 @@
     "id": 14,
     "name": "Mazzanti Evantra",
     "description": "Limited‑production Italian super car with bold styling. :contentReference[oaicite:4]{index=4}",
-    "price": "$ 400,000",
+    "price": 400000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/e8/4f/1e/e84f1e30671cb0af17327d3a28d455b5.jpg"
@@ -131,7 +129,7 @@
     "id": 15,
     "name": "Lamborghini Huracan Tecnica",
     "description": "Track‑enhanced Huracan with sharper chassis, aero tweaks.",
-    "price": "$ 300,000",
+    "price": 300000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/c3/75/fb/c375fbfeb76dfc247c0db161fbf16811.jpg"
@@ -140,7 +138,7 @@
     "id": 16,
     "name": "Ferrari 812 Super fast",
     "description": "Front-mid V12 grand tourer with super car performance. :contentReference[oaicite:5]{index=5}",
-    "price":"$ 420,000",
+    "price": 420000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/736x/40/53/5f/40535f19f70195addbfaf334b1ac81c5.jpg"
@@ -149,7 +147,7 @@
     "id": 17,
     "name": "Ferrari SF90 Stradale",
     "description": "Plug-in hybrid Ferrari combining V8 and electric motors.",
-    "price": "$ 550,000",
+    "price": 550000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/736x/63/f9/80/63f980b15ddc871bbeadc5b4c1ed2358.jpg"
@@ -158,7 +156,7 @@
     "id": 18,
     "name": "Aston Martin DB11 AMR",
     "description": "Refined GT with sporty upgrades and V8 heart.",
-    "price": "$ 240,000",
+    "price": 240000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/a4/5e/30/a45e30709420d8592e1db955f6266863.jpg"
@@ -167,7 +165,7 @@
     "id": 19,
     "name": "Lamborghini Aventador Ultimate",
     "description": "The final Aventador with V12, limited edition.",
-    "price": "$ 600,000",
+    "price": 600000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/58/04/04/580404186a992cb3aa18e4119512227d.jpg"
@@ -176,7 +174,7 @@
     "id": 20,
     "name": "Ford GT",
     "description": "Modern homage to GT40 with carbon fiber and twin-turbo V6.",
-    "price": "$ 500,000",
+    "price": 500000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/3b/c0/4a/3bc04a560e6aebbf65e0777a13ca0b11.jpg"
@@ -185,7 +183,7 @@
     "id": 21,
     "name": "Audi R8 V10 Performance",
     "description": "Mid-engine V10 with quarto AWD and super car balance.",
-    "price": "$ 200,000",
+    "price": 200000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/736x/9f/fe/30/9ffe30f23f2d54f38666b5e827681b85.jpg"
@@ -194,7 +192,7 @@
     "id": 22,
     "name": "Lamborghini Sian FKP 37",
     "description": "Limited hybrid Lambo with super capacitor energy system.",
-    "price": "$ 3,700,000",
+    "price": 3700000,
     "category": "Hyper car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/91/12/dc/9112dc1a47186b01743024d4ebf318f9.jpg"
@@ -203,7 +201,7 @@
     "id": 23,
     "name": "Zenvo Aurora",
     "description": "Danish hyper car with 1,500+ hp and radical styling.",
-    "price": "$ 2,000,000",
+    "price": 2000000,
     "category": "Hyper car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/1f/db/a1/1fdba1ebc3684eeb2f36a94b92a43172.jpg"
@@ -212,7 +210,7 @@
     "id": 24,
     "name": "Brabham BT62",
     "description": "Track‑focused supe car built by Brabham Automobiles.",
-    "price": "$ 1,200,000",
+    "price": 1200000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/6a/2b/4e/6a2b4ed5e65491703b0fe15eb5cc761c.jpg"
@@ -221,7 +219,7 @@
     "id": 25,
     "name": "Lotus Evija",
     "description": "Electric hype car from Lotus with extreme spec.",
-    "price": "$ 2,000,000",
+    "price": 2000000,
     "category": "Hyper car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/29/cb/07/29cb0779ae7387d74e3b87429957dcd2.jpg"
@@ -230,7 +228,7 @@
     "id": 26,
     "name": "SSC Tuatara",
     "description": "American hyper car designed for top speed dominance.",
-    "price": "$ 1,500,000",
+    "price": 1500000,
     "category": "Hyper car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/87/16/31/87163112c44fa78595d1f5c2151257e5.jpg"
@@ -239,7 +237,7 @@
     "id": 27,
     "name": "RUF CTR3",
     "description": "German tuned track‑oriented super car based on Porsche.",
-    "price": "$ 850,000",
+    "price": 850000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/a2/72/f5/a272f5907e4d8faf94d02215afe81105.jpg"
@@ -248,7 +246,7 @@
     "id": 28,
     "name": "GMA T.50",
     "description": "Gordon Murray’s lightweight naturally aspirated V12 super car.",
-    "price": "$ 3,000,000",
+    "price": 3000000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/736x/c5/15/a3/c515a30dc27cd0337dfefee3d54748b5.jpg"
@@ -257,7 +255,7 @@
     "id": 29,
     "name": "De Tomaso P72",
     "description": "Retro‑inspired Italian‑American super car design.",
-    "price": "$ 750,000",
+    "price": 750000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/1b/c7/42/1bc74296881c4cb834deb2e9f7290347.jpg"
@@ -266,7 +264,7 @@
     "id": 30,
     "name": "McLaren Speedtail",
     "description": "Hybrid hyper car with top speed focus and sleek teardrop form.",
-    "price": "$ 2,200,000",
+    "price": 2200000,
     "category": "Hyper car",
     "unit": "USD",
     "image": "https://i.pinimg.com/1200x/ea/d0/21/ead021909ecccf94bca08f418fc55297.jpg"
@@ -275,7 +273,7 @@
     "id": 31,
     "name": "Koenigsegg Regera",
     "description": "Hybrid hyper car with direct drive and ~1,500 hp.",
-    "price": "$ 1,800,000",
+    "price": 1800000,
     "category": "Hyper car",
     "unit": "USD",
     "image": "https://i.pinimg.com/736x/98/b3/6e/98b36ef36711dcefae2e0d17e611a6cc.jpg"
@@ -284,7 +282,7 @@
     "id": 32,
     "name": "Lamborghini Countach LPI 800‑4",
     "description": "Modern revival of classic Countach with hybrid V12 styling.",
-    "price": "$ 2,100,000",
+    "price": 2100000,
     "category": "Super car",
     "unit": "USD",
     "image": "https://i.pinimg.com/736x/06/55/66/065566613909163cc995ab04e8527cff.jpg"
